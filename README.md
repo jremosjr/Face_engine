@@ -22,8 +22,14 @@ Designed to be simple, modular, and easy to plug into existing display code with
 The project should already be configured and working before making the below changes.
 
 - Copy the 2 files from the Face Engine folder, into the main\display folder.
-- In the main\CMakeLists.txt file, add "display\face_engine.cc" to the list of sources.
+- In the main\CMakeLists.txt file, add the below line to the list of sources.
+```
+"display\face_engine.cc"
+```
 - Open main\display\oled_display.cc and paste the code from the Display code.c file.
 - Delete the original SetupUI_128x64() function.
-- Open main\display\oled_display.h and paste "void SetStatus(const char* status) override;" inside the constructor.
+- Open main\display\oled_display.h and paste the below line inside the constructor.
+```
+void SetStatus(const char* status) override;
+```
 - Flash the firmware.
